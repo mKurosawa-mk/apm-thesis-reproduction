@@ -24,8 +24,8 @@
 176,random_trials_20_no_solution,18,results/trials/P176_D18/,results/trials/P176_D18/trials.csv,
 176,random_trials_construction,16,results/trials/P176_D16/,results/trials/P176_D16/trials.csv,
 176,fixed_family_no_solution,18,results/fixed_family/P176_D18/input_normalized.json,results/fixed_family/P176_D18/result.json,
+180,constructed_code,14,results/codes/P180_D14/coefficients.json,results/codes/P180_D14/audit/report.json,results/codes/P180_D14/construction/
 180,constructed_code,16,results/codes/P180_D16/coefficients.json,results/codes/P180_D16/audit/report.json,results/codes/P180_D16/construction/
-180,alternative_code,16,results/codes/P180_D16_alternative/coefficients.json,results/codes/P180_D16_alternative/audit/report.json,results/codes/P180_D16_alternative/construction/
 180,random_trials_20_no_solution,18,results/trials/P180_D18/,results/trials/P180_D18/trials.csv,
 184,constructed_code,14,results/codes/P184_D14/coefficients.json,results/codes/P184_D14/audit/report.json,results/codes/P184_D14/construction/
 184,constructed_code,16,results/codes/P184_D16/coefficients.json,results/codes/P184_D16/audit/report.json,results/trials/P184_D16/trials.csv
