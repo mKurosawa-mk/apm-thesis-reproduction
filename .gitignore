@@ -1,0 +1,5 @@
+/results/
+/reruns/
+*.zip
+__pycache__/
+*.pyc
