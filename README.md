@@ -2,10 +2,10 @@
 
 修士論文の2026年12月20日版（原稿コミット `2eebc8d`、表5.2）に対応する資料です。
 
-**論文に対応する版は [v1.0.6](https://github.com/mKurosawa-mk/apm-thesis-reproduction/tree/v1.0.6) です。** 閲覧権限のあるGitHubアカウントで、次のコマンドから取得できます。タグのページの Code メニューから Download ZIP で取得する方法も利用できます。
+**論文に対応する公開版は [v1.0.7](https://github.com/mKurosawa-mk/apm-thesis-reproduction/tree/v1.0.7) です。** 次のコマンドで取得できます。タグのページの Code メニューから Download ZIP で取得する方法も利用できます。
 
 ~~~powershell
-git clone --branch v1.0.6 https://github.com/mKurosawa-mk/apm-thesis-reproduction.git
+git clone --branch v1.0.7 https://github.com/mKurosawa-mk/apm-thesis-reproduction.git
 cd apm-thesis-reproduction
 ~~~
 
