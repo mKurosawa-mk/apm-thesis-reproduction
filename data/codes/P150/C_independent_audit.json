@@ -1,0 +1,88 @@
+{
+  "result": "PASS_CONDITIONAL_C_CERTIFICATE_AUDIT",
+  "meaning": "Condition replay + complete-root artifact audit + independent full physical CSS/girth/rank",
+  "scope": "J=3 L=12 P=150 target d>=14, specified coefficient family",
+  "target_distance": 14,
+  "analysis_weight_threshold": 12,
+  "input_sha256": "ab3362ac169e7ca370c42144b521d5024ac83490ca1192824cdb6faeae5fce48",
+  "direction_mask": 2440,
+  "modification_family": "translation_half",
+  "physical_matrix": {
+    "n": 1800,
+    "rank_HX": 448,
+    "rank_HZ": 448,
+    "k": 904,
+    "CSS": true,
+    "no_four_cycle_X": true,
+    "no_four_cycle_Z": true
+  },
+  "root_counts": {
+    "X": 900,
+    "Z": 900
+  },
+  "base_catalog_sha256": "a2043ea5ba9b3810140498fa1cc5b960944f5c83bac62a3a671419d59ce41bb7",
+  "affine_safe_pieces": 7,
+  "affine_conditions_checked": {
+    "projected_nonrow": 2820,
+    "row_quotient": 180
+  },
+  "local_quotient_basis_audit": {
+    "basis_groups_checked": 90,
+    "legacy_eta_records": 0
+  },
+  "obstacle_orbits": {
+    "version": "COMMON_PHYSICAL_TRANSLATION_V11",
+    "physical_period": 15,
+    "physical_order": 10,
+    "projected_order": 5,
+    "column_shifts": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "row_shifts": {
+      "X": [
+        15,
+        15,
+        15
+      ],
+      "Z": [
+        15,
+        15,
+        15
+      ]
+    },
+    "counts": {
+      "X": {
+        "full": 7275,
+        "representatives": 1455,
+        "doubled_full": 0,
+        "doubled_representatives": 0
+      },
+      "Z": {
+        "full": 7275,
+        "representatives": 1455,
+        "doubled_full": 0,
+        "doubled_representatives": 0
+      }
+    },
+    "representative_sha256": {
+      "X": "f0cc964ced063e7743ec422467badbf21ac1830a03a5822d679751804c688e7c",
+      "Z": "eba6387ef254d4e24952e3d13f9381b06e0ef12abfc8e8aa793c5b5c46e69032"
+    }
+  },
+  "limitations": [
+    "Proof is conditional on correctness of the rooted circuit enumeration and symbolic affine/quotient derivation.",
+    "This audit independently replays generated conditions but does not independently re-derive every condition.",
+    "This is not a separate full-P minimum-distance search."
+  ]
+}

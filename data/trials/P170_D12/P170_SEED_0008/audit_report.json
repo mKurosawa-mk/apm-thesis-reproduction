@@ -1,0 +1,16 @@
+{
+  "P": 170,
+  "target": 12,
+  "id": "P170_SEED_0008",
+  "family": "translation_half",
+  "input_sha256": "503bf79db14cf247df0fdfd50d362d75e372571946c31b71cface4b945277413",
+  "method": "independent_physical_support_coverage",
+  "status": "PASS_INDEPENDENT_NO_GO",
+  "domain_dimension": 12,
+  "remaining_affine_pieces": 0,
+  "witnesses_checked": {
+    "projected_nonrow": 1
+  },
+  "evidence_sha256": "f147aa56a726c6106ce594f2ec830ef7019c22dfef2862d5429e6695ec8a5aa4",
+  "elapsed_seconds": 0.5657841000065673
+}

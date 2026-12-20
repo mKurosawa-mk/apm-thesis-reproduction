@@ -2,13 +2,20 @@
 
 修士論文の2026年12月20日版（原稿コミット `2eebc8d`、表5.2）に対応する資料です。
 
-**配布ファイルは [apm-reproduction-v1.0.5.zip](https://github.com/mKurosawa-mk/apm-thesis-reproduction/releases/download/v1.0.5/apm-reproduction-v1.0.5.zip) です。** 展開したフォルダを作業ディレクトリにしてください。Python 3.12と、PATH上のC11・C++17対応の `gcc`・`g++` を使用します。WindowsではMSYS2 UCRT64で確認しました。
+**論文に対応する版は [v1.0.6](https://github.com/mKurosawa-mk/apm-thesis-reproduction/tree/v1.0.6) です。** 閲覧権限のあるGitHubアカウントで、次のコマンドから取得できます。タグのページの Code メニューから Download ZIP で取得する方法も利用できます。
+
+~~~powershell
+git clone --branch v1.0.6 https://github.com/mKurosawa-mk/apm-thesis-reproduction.git
+cd apm-thesis-reproduction
+~~~
+
+リポジトリ直下を作業ディレクトリにしてください。Python 3.12と、PATH上のC11・C++17対応の `gcc`・`g++` を使用します。WindowsではMSYS2 UCRT64で確認しました。
 
 ## 収録内容
 
 - `data/code_index.csv` — 19符号の初期・完成係数、掲載パラメータ、採用方向、行列ハッシュ、距離上界の証人と個別判定報告。
 - `data/trial_index.csv` — 19条件各20件、計380件の独立監査済みNO_GOの集計。`data/trial_config.json` が各入力・証拠・監査報告への索引です。保存支持からの障害条件再計算334件、全方向共通の倍化障害の検証46件です。
-- `programs/apm/even/` — 偶数Pの構成実装。`programs/reproduction/` — 構成・距離・後段NO_GOの再実行用プログラム。ZIP内の `SHA256SUMS.txt` で収録物を照合できます。
+- `programs/apm/even/` — 偶数Pの構成実装。`programs/reproduction/` — 構成・距離・後段NO_GOの再実行用プログラム。リポジトリ直下の `SHA256SUMS.txt` でプログラムとデータの内容を照合できます。
 
 ## 実行方法
 

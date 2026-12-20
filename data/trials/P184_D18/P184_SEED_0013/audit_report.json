@@ -1,0 +1,19 @@
+{
+  "P": 184,
+  "target": 18,
+  "id": "P184_SEED_0013",
+  "family": "full_half",
+  "input_sha256": "1beac92863c8da25dfe7618fead21fc90b307e73df3fc71ea3732af23a963eab",
+  "method": "physical_universal_doubled",
+  "status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION",
+  "side": "X",
+  "normalized_seed_sha256": "7c63f35444db018cf950b80dfa57a8ec611a62db3104e0652c33bc31885d2e20",
+  "physical_weight": 16,
+  "checked_dependency_dimension": 2,
+  "projected_rank": 274,
+  "affine_family_dimension": 24,
+  "catalog_complete": false,
+  "positive_certificate": false,
+  "evidence_sha256": "c0c5483513772b1223d915b53ae644813e87685b19e89dd48b4338f237958c54",
+  "elapsed_seconds": 0.08672659998410381
+}

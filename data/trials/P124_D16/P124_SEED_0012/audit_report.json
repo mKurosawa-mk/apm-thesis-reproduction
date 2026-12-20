@@ -1,0 +1,16 @@
+{
+  "P": 124,
+  "target": 16,
+  "id": "P124_SEED_0012",
+  "family": "full_half",
+  "input_sha256": "614ddbf63ff7430e64c21601f51eb5596c87685d46f978a6cfdef2c3208bbcd8",
+  "method": "independent_physical_support_coverage",
+  "status": "PASS_INDEPENDENT_NO_GO",
+  "domain_dimension": 19,
+  "remaining_affine_pieces": 0,
+  "witnesses_checked": {
+    "projected_nonrow": 644
+  },
+  "evidence_sha256": "80c83a648a07b72fcf50655c271348bbe0f7a1d530f31f36d0cabe502d65da94",
+  "elapsed_seconds": 3.0010265999881085
+}

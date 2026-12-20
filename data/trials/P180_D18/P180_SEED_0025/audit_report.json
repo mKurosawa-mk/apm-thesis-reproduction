@@ -1,0 +1,19 @@
+{
+  "P": 180,
+  "target": 18,
+  "id": "P180_SEED_0025",
+  "family": "full_half",
+  "input_sha256": "1257c9bd92696d6bc40f734b0c0fbf9c1526c99c4f2d23619315694d72db14c1",
+  "method": "physical_universal_doubled",
+  "status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION",
+  "side": "X",
+  "normalized_seed_sha256": "7887922eaa7f2318d64a20e0c80f4dc567d39ee7bd1a76cf4493e956168de597",
+  "physical_weight": 16,
+  "checked_dependency_dimension": 2,
+  "projected_rank": 268,
+  "affine_family_dimension": 24,
+  "catalog_complete": false,
+  "positive_certificate": false,
+  "evidence_sha256": "b100ef2d80ce953f4808c016b0fa9ad1087c8a62cc2c59df95f48a95d7a9205f",
+  "elapsed_seconds": 0.08462679997319356
+}

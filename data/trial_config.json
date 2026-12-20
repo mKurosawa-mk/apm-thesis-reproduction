@@ -1,0 +1,3042 @@
+{
+  "P92_D14": {
+    "P": 92,
+    "target": 14,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P92_SEED_0001",
+        "input": "data/trials/P92_D14/P92_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0002",
+        "input": "data/trials/P92_D14/P92_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0003",
+        "input": "data/trials/P92_D14/P92_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0009",
+        "input": "data/trials/P92_D14/P92_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0011",
+        "input": "data/trials/P92_D14/P92_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0012",
+        "input": "data/trials/P92_D14/P92_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0013",
+        "input": "data/trials/P92_D14/P92_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0015",
+        "input": "data/trials/P92_D14/P92_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0021",
+        "input": "data/trials/P92_D14/P92_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0026",
+        "input": "data/trials/P92_D14/P92_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0032",
+        "input": "data/trials/P92_D14/P92_SEED_0032/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0032/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0032/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0042",
+        "input": "data/trials/P92_D14/P92_SEED_0042/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0042/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0042/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0044",
+        "input": "data/trials/P92_D14/P92_SEED_0044/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0044/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0044/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0046",
+        "input": "data/trials/P92_D14/P92_SEED_0046/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0046/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0046/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0052",
+        "input": "data/trials/P92_D14/P92_SEED_0052/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0052/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0052/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0053",
+        "input": "data/trials/P92_D14/P92_SEED_0053/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0053/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0053/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0054",
+        "input": "data/trials/P92_D14/P92_SEED_0054/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0054/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0054/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0056",
+        "input": "data/trials/P92_D14/P92_SEED_0056/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0056/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0056/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0058",
+        "input": "data/trials/P92_D14/P92_SEED_0058/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0058/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0058/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P92_SEED_0070",
+        "input": "data/trials/P92_D14/P92_SEED_0070/input_normalized.json",
+        "evidence": "data/trials/P92_D14/P92_SEED_0070/derived_conditions.jsonl",
+        "report": "data/trials/P92_D14/P92_SEED_0070/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P120_D14": {
+    "P": 120,
+    "target": 14,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P120_SEED_0003",
+        "input": "data/trials/P120_D14/P120_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0005",
+        "input": "data/trials/P120_D14/P120_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0009",
+        "input": "data/trials/P120_D14/P120_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0011",
+        "input": "data/trials/P120_D14/P120_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0012",
+        "input": "data/trials/P120_D14/P120_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0014",
+        "input": "data/trials/P120_D14/P120_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0015",
+        "input": "data/trials/P120_D14/P120_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0016",
+        "input": "data/trials/P120_D14/P120_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0018",
+        "input": "data/trials/P120_D14/P120_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0019",
+        "input": "data/trials/P120_D14/P120_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0022",
+        "input": "data/trials/P120_D14/P120_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0023",
+        "input": "data/trials/P120_D14/P120_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0025",
+        "input": "data/trials/P120_D14/P120_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0028",
+        "input": "data/trials/P120_D14/P120_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0035",
+        "input": "data/trials/P120_D14/P120_SEED_0035/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0035/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0035/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0036",
+        "input": "data/trials/P120_D14/P120_SEED_0036/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0036/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0036/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0038",
+        "input": "data/trials/P120_D14/P120_SEED_0038/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0038/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0038/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0048",
+        "input": "data/trials/P120_D14/P120_SEED_0048/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0048/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0048/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0049",
+        "input": "data/trials/P120_D14/P120_SEED_0049/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0049/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0049/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P120_SEED_0050",
+        "input": "data/trials/P120_D14/P120_SEED_0050/input_normalized.json",
+        "evidence": "data/trials/P120_D14/P120_SEED_0050/derived_conditions.jsonl",
+        "report": "data/trials/P120_D14/P120_SEED_0050/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P124_D16": {
+    "P": 124,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P124_SEED_0001",
+        "input": "data/trials/P124_D16/P124_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0002",
+        "input": "data/trials/P124_D16/P124_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0004",
+        "input": "data/trials/P124_D16/P124_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0004/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0010",
+        "input": "data/trials/P124_D16/P124_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0012",
+        "input": "data/trials/P124_D16/P124_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0015",
+        "input": "data/trials/P124_D16/P124_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0018",
+        "input": "data/trials/P124_D16/P124_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0020",
+        "input": "data/trials/P124_D16/P124_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0020/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0021",
+        "input": "data/trials/P124_D16/P124_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0022",
+        "input": "data/trials/P124_D16/P124_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0026",
+        "input": "data/trials/P124_D16/P124_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0027",
+        "input": "data/trials/P124_D16/P124_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0030",
+        "input": "data/trials/P124_D16/P124_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0030/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0034",
+        "input": "data/trials/P124_D16/P124_SEED_0034/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0034/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0034/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0035",
+        "input": "data/trials/P124_D16/P124_SEED_0035/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0035/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0035/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0036",
+        "input": "data/trials/P124_D16/P124_SEED_0036/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0036/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0036/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0037",
+        "input": "data/trials/P124_D16/P124_SEED_0037/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0037/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0037/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0039",
+        "input": "data/trials/P124_D16/P124_SEED_0039/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0039/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0039/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0040",
+        "input": "data/trials/P124_D16/P124_SEED_0040/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0040/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0040/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P124_SEED_0043",
+        "input": "data/trials/P124_D16/P124_SEED_0043/input_normalized.json",
+        "evidence": "data/trials/P124_D16/P124_SEED_0043/derived_conditions.jsonl",
+        "report": "data/trials/P124_D16/P124_SEED_0043/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P126_D14": {
+    "P": 126,
+    "target": 14,
+    "modification_family": "translation_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P126_SEED_0035",
+        "input": "data/trials/P126_D14/P126_SEED_0035/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0035/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0035/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0061",
+        "input": "data/trials/P126_D14/P126_SEED_0061/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0061/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0061/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0069",
+        "input": "data/trials/P126_D14/P126_SEED_0069/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0069/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0069/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0087",
+        "input": "data/trials/P126_D14/P126_SEED_0087/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0087/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0087/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0116",
+        "input": "data/trials/P126_D14/P126_SEED_0116/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0116/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0116/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0177",
+        "input": "data/trials/P126_D14/P126_SEED_0177/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0177/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0177/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0274",
+        "input": "data/trials/P126_D14/P126_SEED_0274/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0274/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0274/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0341",
+        "input": "data/trials/P126_D14/P126_SEED_0341/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0341/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0341/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0361",
+        "input": "data/trials/P126_D14/P126_SEED_0361/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0361/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0361/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0389",
+        "input": "data/trials/P126_D14/P126_SEED_0389/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0389/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0389/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0390",
+        "input": "data/trials/P126_D14/P126_SEED_0390/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0390/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0390/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0395",
+        "input": "data/trials/P126_D14/P126_SEED_0395/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0395/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0395/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0441",
+        "input": "data/trials/P126_D14/P126_SEED_0441/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0441/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0441/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0482",
+        "input": "data/trials/P126_D14/P126_SEED_0482/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0482/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0482/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0540",
+        "input": "data/trials/P126_D14/P126_SEED_0540/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0540/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0540/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0541",
+        "input": "data/trials/P126_D14/P126_SEED_0541/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0541/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0541/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0571",
+        "input": "data/trials/P126_D14/P126_SEED_0571/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0571/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0571/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0575",
+        "input": "data/trials/P126_D14/P126_SEED_0575/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0575/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0575/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0578",
+        "input": "data/trials/P126_D14/P126_SEED_0578/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0578/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0578/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P126_SEED_0601",
+        "input": "data/trials/P126_D14/P126_SEED_0601/input_normalized.json",
+        "evidence": "data/trials/P126_D14/P126_SEED_0601/derived_conditions.jsonl",
+        "report": "data/trials/P126_D14/P126_SEED_0601/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P132_D16": {
+    "P": 132,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P132_SEED_0002",
+        "input": "data/trials/P132_D16/P132_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0004",
+        "input": "data/trials/P132_D16/P132_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0004/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0005",
+        "input": "data/trials/P132_D16/P132_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0006",
+        "input": "data/trials/P132_D16/P132_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0007",
+        "input": "data/trials/P132_D16/P132_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0008",
+        "input": "data/trials/P132_D16/P132_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0009",
+        "input": "data/trials/P132_D16/P132_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0010",
+        "input": "data/trials/P132_D16/P132_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0011",
+        "input": "data/trials/P132_D16/P132_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0013",
+        "input": "data/trials/P132_D16/P132_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0015",
+        "input": "data/trials/P132_D16/P132_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0016",
+        "input": "data/trials/P132_D16/P132_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0018",
+        "input": "data/trials/P132_D16/P132_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0019",
+        "input": "data/trials/P132_D16/P132_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0022",
+        "input": "data/trials/P132_D16/P132_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0025",
+        "input": "data/trials/P132_D16/P132_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0026",
+        "input": "data/trials/P132_D16/P132_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0027",
+        "input": "data/trials/P132_D16/P132_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0028",
+        "input": "data/trials/P132_D16/P132_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P132_SEED_0030",
+        "input": "data/trials/P132_D16/P132_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P132_D16/P132_SEED_0030/derived_conditions.jsonl",
+        "report": "data/trials/P132_D16/P132_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P136_D16": {
+    "P": 136,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 2,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P136_SEED_0004",
+        "input": "data/trials/P136_D16/P136_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0004/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0005",
+        "input": "data/trials/P136_D16/P136_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0006",
+        "input": "data/trials/P136_D16/P136_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0008",
+        "input": "data/trials/P136_D16/P136_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0011",
+        "input": "data/trials/P136_D16/P136_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0013",
+        "input": "data/trials/P136_D16/P136_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0016",
+        "input": "data/trials/P136_D16/P136_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0017",
+        "input": "data/trials/P136_D16/P136_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0018",
+        "input": "data/trials/P136_D16/P136_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0021",
+        "input": "data/trials/P136_D16/P136_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0022",
+        "input": "data/trials/P136_D16/P136_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0025",
+        "input": "data/trials/P136_D16/P136_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0026",
+        "input": "data/trials/P136_D16/P136_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0029",
+        "input": "data/trials/P136_D16/P136_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0029/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0030",
+        "input": "data/trials/P136_D16/P136_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0030/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0032",
+        "input": "data/trials/P136_D16/P136_SEED_0032/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0032/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0032/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0034",
+        "input": "data/trials/P136_D16/P136_SEED_0034/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0034/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0034/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0036",
+        "input": "data/trials/P136_D16/P136_SEED_0036/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0036/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0036/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0037",
+        "input": "data/trials/P136_D16/P136_SEED_0037/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0037/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0037/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P136_SEED_0038",
+        "input": "data/trials/P136_D16/P136_SEED_0038/input_normalized.json",
+        "evidence": "data/trials/P136_D16/P136_SEED_0038/derived_conditions.jsonl",
+        "report": "data/trials/P136_D16/P136_SEED_0038/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P140_D16": {
+    "P": 140,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 2,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P140_SEED_0001",
+        "input": "data/trials/P140_D16/P140_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0002",
+        "input": "data/trials/P140_D16/P140_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0003",
+        "input": "data/trials/P140_D16/P140_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0006",
+        "input": "data/trials/P140_D16/P140_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0008",
+        "input": "data/trials/P140_D16/P140_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0009",
+        "input": "data/trials/P140_D16/P140_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0010",
+        "input": "data/trials/P140_D16/P140_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0013",
+        "input": "data/trials/P140_D16/P140_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0014",
+        "input": "data/trials/P140_D16/P140_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0018",
+        "input": "data/trials/P140_D16/P140_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0019",
+        "input": "data/trials/P140_D16/P140_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0022",
+        "input": "data/trials/P140_D16/P140_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0023",
+        "input": "data/trials/P140_D16/P140_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0024",
+        "input": "data/trials/P140_D16/P140_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0025",
+        "input": "data/trials/P140_D16/P140_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0026",
+        "input": "data/trials/P140_D16/P140_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0029",
+        "input": "data/trials/P140_D16/P140_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0029/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0032",
+        "input": "data/trials/P140_D16/P140_SEED_0032/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0032/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0032/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0033",
+        "input": "data/trials/P140_D16/P140_SEED_0033/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0033/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0033/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P140_SEED_0034",
+        "input": "data/trials/P140_D16/P140_SEED_0034/input_normalized.json",
+        "evidence": "data/trials/P140_D16/P140_SEED_0034/derived_conditions.jsonl",
+        "report": "data/trials/P140_D16/P140_SEED_0034/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P144_D16": {
+    "P": 144,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P144_SEED_0002",
+        "input": "data/trials/P144_D16/P144_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0005",
+        "input": "data/trials/P144_D16/P144_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0006",
+        "input": "data/trials/P144_D16/P144_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0007",
+        "input": "data/trials/P144_D16/P144_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0010",
+        "input": "data/trials/P144_D16/P144_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0011",
+        "input": "data/trials/P144_D16/P144_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0012",
+        "input": "data/trials/P144_D16/P144_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0013",
+        "input": "data/trials/P144_D16/P144_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0015",
+        "input": "data/trials/P144_D16/P144_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0017",
+        "input": "data/trials/P144_D16/P144_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0020",
+        "input": "data/trials/P144_D16/P144_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0020/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0021",
+        "input": "data/trials/P144_D16/P144_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0024",
+        "input": "data/trials/P144_D16/P144_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0025",
+        "input": "data/trials/P144_D16/P144_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0026",
+        "input": "data/trials/P144_D16/P144_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0028",
+        "input": "data/trials/P144_D16/P144_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0029",
+        "input": "data/trials/P144_D16/P144_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0029/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0030",
+        "input": "data/trials/P144_D16/P144_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0030/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0031",
+        "input": "data/trials/P144_D16/P144_SEED_0031/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0031/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0031/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P144_SEED_0033",
+        "input": "data/trials/P144_D16/P144_SEED_0033/input_normalized.json",
+        "evidence": "data/trials/P144_D16/P144_SEED_0033/derived_conditions.jsonl",
+        "report": "data/trials/P144_D16/P144_SEED_0033/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P148_D16": {
+    "P": 148,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P148_SEED_0003",
+        "input": "data/trials/P148_D16/P148_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0006",
+        "input": "data/trials/P148_D16/P148_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0009",
+        "input": "data/trials/P148_D16/P148_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0010",
+        "input": "data/trials/P148_D16/P148_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0011",
+        "input": "data/trials/P148_D16/P148_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0012",
+        "input": "data/trials/P148_D16/P148_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0013",
+        "input": "data/trials/P148_D16/P148_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0014",
+        "input": "data/trials/P148_D16/P148_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0015",
+        "input": "data/trials/P148_D16/P148_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0016",
+        "input": "data/trials/P148_D16/P148_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0017",
+        "input": "data/trials/P148_D16/P148_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0018",
+        "input": "data/trials/P148_D16/P148_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0019",
+        "input": "data/trials/P148_D16/P148_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0021",
+        "input": "data/trials/P148_D16/P148_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0022",
+        "input": "data/trials/P148_D16/P148_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0023",
+        "input": "data/trials/P148_D16/P148_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0024",
+        "input": "data/trials/P148_D16/P148_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0025",
+        "input": "data/trials/P148_D16/P148_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0026",
+        "input": "data/trials/P148_D16/P148_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P148_SEED_0028",
+        "input": "data/trials/P148_D16/P148_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P148_D16/P148_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P148_D16/P148_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P150_D16": {
+    "P": 150,
+    "target": 16,
+    "modification_family": "translation_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P150_SEED_0013",
+        "input": "data/trials/P150_D16/P150_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0014",
+        "input": "data/trials/P150_D16/P150_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0015",
+        "input": "data/trials/P150_D16/P150_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0019",
+        "input": "data/trials/P150_D16/P150_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0022",
+        "input": "data/trials/P150_D16/P150_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0031",
+        "input": "data/trials/P150_D16/P150_SEED_0031/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0031/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0031/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0037",
+        "input": "data/trials/P150_D16/P150_SEED_0037/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0037/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0037/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0038",
+        "input": "data/trials/P150_D16/P150_SEED_0038/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0038/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0038/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0041",
+        "input": "data/trials/P150_D16/P150_SEED_0041/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0041/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0041/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0042",
+        "input": "data/trials/P150_D16/P150_SEED_0042/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0042/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0042/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0043",
+        "input": "data/trials/P150_D16/P150_SEED_0043/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0043/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0043/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0056",
+        "input": "data/trials/P150_D16/P150_SEED_0056/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0056/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0056/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0058",
+        "input": "data/trials/P150_D16/P150_SEED_0058/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0058/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0058/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0064",
+        "input": "data/trials/P150_D16/P150_SEED_0064/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0064/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0064/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0067",
+        "input": "data/trials/P150_D16/P150_SEED_0067/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0067/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0067/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0068",
+        "input": "data/trials/P150_D16/P150_SEED_0068/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0068/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0068/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0072",
+        "input": "data/trials/P150_D16/P150_SEED_0072/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0072/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0072/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0077",
+        "input": "data/trials/P150_D16/P150_SEED_0077/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0077/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0077/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0078",
+        "input": "data/trials/P150_D16/P150_SEED_0078/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0078/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0078/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P150_SEED_0082",
+        "input": "data/trials/P150_D16/P150_SEED_0082/input_normalized.json",
+        "evidence": "data/trials/P150_D16/P150_SEED_0082/derived_conditions.jsonl",
+        "report": "data/trials/P150_D16/P150_SEED_0082/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P152_D16": {
+    "P": 152,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P152_SEED_0001",
+        "input": "data/trials/P152_D16/P152_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0002",
+        "input": "data/trials/P152_D16/P152_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0004",
+        "input": "data/trials/P152_D16/P152_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0004/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0005",
+        "input": "data/trials/P152_D16/P152_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0006",
+        "input": "data/trials/P152_D16/P152_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0007",
+        "input": "data/trials/P152_D16/P152_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0008",
+        "input": "data/trials/P152_D16/P152_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0009",
+        "input": "data/trials/P152_D16/P152_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0010",
+        "input": "data/trials/P152_D16/P152_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0012",
+        "input": "data/trials/P152_D16/P152_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0014",
+        "input": "data/trials/P152_D16/P152_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0018",
+        "input": "data/trials/P152_D16/P152_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0019",
+        "input": "data/trials/P152_D16/P152_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0023",
+        "input": "data/trials/P152_D16/P152_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0024",
+        "input": "data/trials/P152_D16/P152_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0025",
+        "input": "data/trials/P152_D16/P152_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0027",
+        "input": "data/trials/P152_D16/P152_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0028",
+        "input": "data/trials/P152_D16/P152_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0029",
+        "input": "data/trials/P152_D16/P152_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0029/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P152_SEED_0033",
+        "input": "data/trials/P152_D16/P152_SEED_0033/input_normalized.json",
+        "evidence": "data/trials/P152_D16/P152_SEED_0033/derived_conditions.jsonl",
+        "report": "data/trials/P152_D16/P152_SEED_0033/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P156_D16": {
+    "P": 156,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P156_SEED_0001",
+        "input": "data/trials/P156_D16/P156_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0002",
+        "input": "data/trials/P156_D16/P156_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0005",
+        "input": "data/trials/P156_D16/P156_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0006",
+        "input": "data/trials/P156_D16/P156_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0007",
+        "input": "data/trials/P156_D16/P156_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0008",
+        "input": "data/trials/P156_D16/P156_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0010",
+        "input": "data/trials/P156_D16/P156_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0011",
+        "input": "data/trials/P156_D16/P156_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0014",
+        "input": "data/trials/P156_D16/P156_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0017",
+        "input": "data/trials/P156_D16/P156_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0019",
+        "input": "data/trials/P156_D16/P156_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0020",
+        "input": "data/trials/P156_D16/P156_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0020/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0021",
+        "input": "data/trials/P156_D16/P156_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0022",
+        "input": "data/trials/P156_D16/P156_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0023",
+        "input": "data/trials/P156_D16/P156_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0025",
+        "input": "data/trials/P156_D16/P156_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0026",
+        "input": "data/trials/P156_D16/P156_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0028",
+        "input": "data/trials/P156_D16/P156_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0031",
+        "input": "data/trials/P156_D16/P156_SEED_0031/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0031/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0031/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P156_SEED_0033",
+        "input": "data/trials/P156_D16/P156_SEED_0033/input_normalized.json",
+        "evidence": "data/trials/P156_D16/P156_SEED_0033/derived_conditions.jsonl",
+        "report": "data/trials/P156_D16/P156_SEED_0033/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P164_D16": {
+    "P": 164,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P164_SEED_0001",
+        "input": "data/trials/P164_D16/P164_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0002",
+        "input": "data/trials/P164_D16/P164_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0003",
+        "input": "data/trials/P164_D16/P164_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0004",
+        "input": "data/trials/P164_D16/P164_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0004/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0005",
+        "input": "data/trials/P164_D16/P164_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0006",
+        "input": "data/trials/P164_D16/P164_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0007",
+        "input": "data/trials/P164_D16/P164_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0008",
+        "input": "data/trials/P164_D16/P164_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0009",
+        "input": "data/trials/P164_D16/P164_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0011",
+        "input": "data/trials/P164_D16/P164_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0012",
+        "input": "data/trials/P164_D16/P164_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0013",
+        "input": "data/trials/P164_D16/P164_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0014",
+        "input": "data/trials/P164_D16/P164_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0015",
+        "input": "data/trials/P164_D16/P164_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0016",
+        "input": "data/trials/P164_D16/P164_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0020",
+        "input": "data/trials/P164_D16/P164_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0020/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0022",
+        "input": "data/trials/P164_D16/P164_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0025",
+        "input": "data/trials/P164_D16/P164_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0027",
+        "input": "data/trials/P164_D16/P164_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P164_SEED_0028",
+        "input": "data/trials/P164_D16/P164_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P164_D16/P164_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P164_D16/P164_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P168_D16": {
+    "P": 168,
+    "target": 16,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P168_SEED_0001",
+        "input": "data/trials/P168_D16/P168_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0002",
+        "input": "data/trials/P168_D16/P168_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0002/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0003",
+        "input": "data/trials/P168_D16/P168_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0003/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0005",
+        "input": "data/trials/P168_D16/P168_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0007",
+        "input": "data/trials/P168_D16/P168_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0008",
+        "input": "data/trials/P168_D16/P168_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0009",
+        "input": "data/trials/P168_D16/P168_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0010",
+        "input": "data/trials/P168_D16/P168_SEED_0010/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0010/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0010/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0011",
+        "input": "data/trials/P168_D16/P168_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0011/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0012",
+        "input": "data/trials/P168_D16/P168_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0013",
+        "input": "data/trials/P168_D16/P168_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0015",
+        "input": "data/trials/P168_D16/P168_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0016",
+        "input": "data/trials/P168_D16/P168_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0018",
+        "input": "data/trials/P168_D16/P168_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0019",
+        "input": "data/trials/P168_D16/P168_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0021",
+        "input": "data/trials/P168_D16/P168_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0022",
+        "input": "data/trials/P168_D16/P168_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0025",
+        "input": "data/trials/P168_D16/P168_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0025/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0026",
+        "input": "data/trials/P168_D16/P168_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P168_SEED_0030",
+        "input": "data/trials/P168_D16/P168_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P168_D16/P168_SEED_0030/derived_conditions.jsonl",
+        "report": "data/trials/P168_D16/P168_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P170_D12": {
+    "P": 170,
+    "target": 12,
+    "modification_family": "translation_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P170_SEED_0001",
+        "input": "data/trials/P170_D12/P170_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0001/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0005",
+        "input": "data/trials/P170_D12/P170_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0007",
+        "input": "data/trials/P170_D12/P170_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0008",
+        "input": "data/trials/P170_D12/P170_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0009",
+        "input": "data/trials/P170_D12/P170_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0012",
+        "input": "data/trials/P170_D12/P170_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0013",
+        "input": "data/trials/P170_D12/P170_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0014",
+        "input": "data/trials/P170_D12/P170_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0015",
+        "input": "data/trials/P170_D12/P170_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0016",
+        "input": "data/trials/P170_D12/P170_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0017",
+        "input": "data/trials/P170_D12/P170_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0018",
+        "input": "data/trials/P170_D12/P170_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0019",
+        "input": "data/trials/P170_D12/P170_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0020",
+        "input": "data/trials/P170_D12/P170_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0020/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0021",
+        "input": "data/trials/P170_D12/P170_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0022",
+        "input": "data/trials/P170_D12/P170_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0022/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0024",
+        "input": "data/trials/P170_D12/P170_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0026",
+        "input": "data/trials/P170_D12/P170_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0028",
+        "input": "data/trials/P170_D12/P170_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P170_SEED_0029",
+        "input": "data/trials/P170_D12/P170_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P170_D12/P170_SEED_0029/derived_conditions.jsonl",
+        "report": "data/trials/P170_D12/P170_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P176_D18": {
+    "P": 176,
+    "target": 18,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P176_SEED_0001",
+        "input": "data/trials/P176_D18/P176_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0001/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0007",
+        "input": "data/trials/P176_D18/P176_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0007/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0011",
+        "input": "data/trials/P176_D18/P176_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0011/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0013",
+        "input": "data/trials/P176_D18/P176_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0013/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0014",
+        "input": "data/trials/P176_D18/P176_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0014/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0016",
+        "input": "data/trials/P176_D18/P176_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0018",
+        "input": "data/trials/P176_D18/P176_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0018/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0020",
+        "input": "data/trials/P176_D18/P176_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0020/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0021",
+        "input": "data/trials/P176_D18/P176_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0022",
+        "input": "data/trials/P176_D18/P176_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0022/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0023",
+        "input": "data/trials/P176_D18/P176_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0023/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0024",
+        "input": "data/trials/P176_D18/P176_SEED_0024/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0024/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0024/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0025",
+        "input": "data/trials/P176_D18/P176_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0025/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0027",
+        "input": "data/trials/P176_D18/P176_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0028",
+        "input": "data/trials/P176_D18/P176_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0028/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0029",
+        "input": "data/trials/P176_D18/P176_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0029/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0030",
+        "input": "data/trials/P176_D18/P176_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0030/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0032",
+        "input": "data/trials/P176_D18/P176_SEED_0032/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0032/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0032/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P176_SEED_0033",
+        "input": "data/trials/P176_D18/P176_SEED_0033/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0033/derived_conditions.jsonl",
+        "report": "data/trials/P176_D18/P176_SEED_0033/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P176_SEED_0034",
+        "input": "data/trials/P176_D18/P176_SEED_0034/input_normalized.json",
+        "evidence": "data/trials/P176_D18/P176_SEED_0034/partial_doubled_certificate.json",
+        "report": "data/trials/P176_D18/P176_SEED_0034/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      }
+    ]
+  },
+  "P180_D18": {
+    "P": 180,
+    "target": 18,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P180_SEED_0001",
+        "input": "data/trials/P180_D18/P180_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0001/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0003",
+        "input": "data/trials/P180_D18/P180_SEED_0003/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0003/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0003/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0005",
+        "input": "data/trials/P180_D18/P180_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0005/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0006",
+        "input": "data/trials/P180_D18/P180_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0007",
+        "input": "data/trials/P180_D18/P180_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0008",
+        "input": "data/trials/P180_D18/P180_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0008/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0009",
+        "input": "data/trials/P180_D18/P180_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0012",
+        "input": "data/trials/P180_D18/P180_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0013",
+        "input": "data/trials/P180_D18/P180_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0013/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0014",
+        "input": "data/trials/P180_D18/P180_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0014/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0015",
+        "input": "data/trials/P180_D18/P180_SEED_0015/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0015/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0015/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0017",
+        "input": "data/trials/P180_D18/P180_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0017/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0019",
+        "input": "data/trials/P180_D18/P180_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0019/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0020",
+        "input": "data/trials/P180_D18/P180_SEED_0020/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0020/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0020/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0021",
+        "input": "data/trials/P180_D18/P180_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0021/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0022",
+        "input": "data/trials/P180_D18/P180_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0022/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0023",
+        "input": "data/trials/P180_D18/P180_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0025",
+        "input": "data/trials/P180_D18/P180_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0025/partial_doubled_certificate.json",
+        "report": "data/trials/P180_D18/P180_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P180_SEED_0026",
+        "input": "data/trials/P180_D18/P180_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P180_SEED_0027",
+        "input": "data/trials/P180_D18/P180_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P180_D18/P180_SEED_0027/derived_conditions.jsonl",
+        "report": "data/trials/P180_D18/P180_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      }
+    ]
+  },
+  "P184_D18": {
+    "P": 184,
+    "target": 18,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P184_SEED_0004",
+        "input": "data/trials/P184_D18/P184_SEED_0004/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0004/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0004/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0005",
+        "input": "data/trials/P184_D18/P184_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0005/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0006",
+        "input": "data/trials/P184_D18/P184_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0006/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0007",
+        "input": "data/trials/P184_D18/P184_SEED_0007/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0007/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0007/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0009",
+        "input": "data/trials/P184_D18/P184_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0012",
+        "input": "data/trials/P184_D18/P184_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0012/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0013",
+        "input": "data/trials/P184_D18/P184_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0013/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0014",
+        "input": "data/trials/P184_D18/P184_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0014/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0016",
+        "input": "data/trials/P184_D18/P184_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0016/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0017",
+        "input": "data/trials/P184_D18/P184_SEED_0017/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0017/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0017/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0018",
+        "input": "data/trials/P184_D18/P184_SEED_0018/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0018/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0018/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0019",
+        "input": "data/trials/P184_D18/P184_SEED_0019/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0019/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0019/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0021",
+        "input": "data/trials/P184_D18/P184_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0021/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0022",
+        "input": "data/trials/P184_D18/P184_SEED_0022/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0022/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0022/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0023",
+        "input": "data/trials/P184_D18/P184_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0023/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0025",
+        "input": "data/trials/P184_D18/P184_SEED_0025/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0025/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0025/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0026",
+        "input": "data/trials/P184_D18/P184_SEED_0026/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0026/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0026/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0028",
+        "input": "data/trials/P184_D18/P184_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P184_D18/P184_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P184_SEED_0029",
+        "input": "data/trials/P184_D18/P184_SEED_0029/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0029/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0029/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P184_SEED_0030",
+        "input": "data/trials/P184_D18/P184_SEED_0030/input_normalized.json",
+        "evidence": "data/trials/P184_D18/P184_SEED_0030/partial_doubled_certificate.json",
+        "report": "data/trials/P184_D18/P184_SEED_0030/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      }
+    ]
+  },
+  "P192_D18": {
+    "P": 192,
+    "target": 18,
+    "modification_family": "full_half",
+    "source_version": 1,
+    "rerun_options": [
+      "--root-batch",
+      "24",
+      "--seconds-limit",
+      "240",
+      "--node-limit",
+      "0",
+      "--max-rounds",
+      "6",
+      "--max-composed-words",
+      "100000000"
+    ],
+    "cases": [
+      {
+        "id": "P192_SEED_0001",
+        "input": "data/trials/P192_D18/P192_SEED_0001/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0001/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0001/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0002",
+        "input": "data/trials/P192_D18/P192_SEED_0002/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0002/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0002/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0005",
+        "input": "data/trials/P192_D18/P192_SEED_0005/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0005/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0005/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0006",
+        "input": "data/trials/P192_D18/P192_SEED_0006/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0006/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0006/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0008",
+        "input": "data/trials/P192_D18/P192_SEED_0008/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0008/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0008/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0009",
+        "input": "data/trials/P192_D18/P192_SEED_0009/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0009/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0009/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0011",
+        "input": "data/trials/P192_D18/P192_SEED_0011/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0011/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0011/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0012",
+        "input": "data/trials/P192_D18/P192_SEED_0012/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0012/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0012/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0013",
+        "input": "data/trials/P192_D18/P192_SEED_0013/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0013/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0013/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0014",
+        "input": "data/trials/P192_D18/P192_SEED_0014/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0014/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0014/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0016",
+        "input": "data/trials/P192_D18/P192_SEED_0016/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0016/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0016/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0021",
+        "input": "data/trials/P192_D18/P192_SEED_0021/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0021/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0021/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0023",
+        "input": "data/trials/P192_D18/P192_SEED_0023/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0023/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0023/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0027",
+        "input": "data/trials/P192_D18/P192_SEED_0027/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0027/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0027/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0028",
+        "input": "data/trials/P192_D18/P192_SEED_0028/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0028/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0028/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0031",
+        "input": "data/trials/P192_D18/P192_SEED_0031/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0031/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0031/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0032",
+        "input": "data/trials/P192_D18/P192_SEED_0032/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0032/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0032/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      },
+      {
+        "id": "P192_SEED_0034",
+        "input": "data/trials/P192_D18/P192_SEED_0034/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0034/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0034/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0035",
+        "input": "data/trials/P192_D18/P192_SEED_0035/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0035/derived_conditions.jsonl",
+        "report": "data/trials/P192_D18/P192_SEED_0035/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_NO_GO"
+      },
+      {
+        "id": "P192_SEED_0036",
+        "input": "data/trials/P192_D18/P192_SEED_0036/input_normalized.json",
+        "evidence": "data/trials/P192_D18/P192_SEED_0036/partial_doubled_certificate.json",
+        "report": "data/trials/P192_D18/P192_SEED_0036/audit_report.json",
+        "expected_status": "PASS_INDEPENDENT_DOUBLED_OBSTRUCTION"
+      }
+    ]
+  }
+}

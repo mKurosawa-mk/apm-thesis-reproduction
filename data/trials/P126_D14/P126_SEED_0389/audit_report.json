@@ -1,0 +1,16 @@
+{
+  "P": 126,
+  "target": 14,
+  "id": "P126_SEED_0389",
+  "family": "translation_half",
+  "input_sha256": "ff35d3554712ac4631eacde9f993f8a11c6659e9428bef2c492fe9811988677a",
+  "method": "independent_physical_support_coverage",
+  "status": "PASS_INDEPENDENT_NO_GO",
+  "domain_dimension": 12,
+  "remaining_affine_pieces": 0,
+  "witnesses_checked": {
+    "projected_nonrow": 87
+  },
+  "evidence_sha256": "3089038063c54196e7973c63afbde212bfbd6810d4c7734148e26ec6273ea16d",
+  "elapsed_seconds": 0.12378249998437241
+}

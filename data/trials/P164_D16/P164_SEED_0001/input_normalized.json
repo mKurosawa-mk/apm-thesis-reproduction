@@ -1,0 +1,67 @@
+{
+  "id": "P164_SEED_0001",
+  "P": 164,
+  "J": 3,
+  "L": 12,
+  "target_distance": 16,
+  "modification_family": "full_half",
+  "seed": {
+    "a": [
+      1,
+      1,
+      1,
+      83,
+      1,
+      1
+    ],
+    "b": [
+      70,
+      76,
+      132,
+      73,
+      106,
+      82
+    ],
+    "c": [
+      83,
+      1,
+      83,
+      83,
+      83,
+      1
+    ],
+    "d": [
+      152,
+      26,
+      157,
+      99,
+      89,
+      2
+    ]
+  },
+  "generator": {
+    "method": "KernelSampler_A30_P_sensitive_random_pools",
+    "arm": "one_mod82",
+    "slope_trial": 2,
+    "draws_per_slope": 32,
+    "rng_seed": 202776046,
+    "strategy": "balanced",
+    "sha256_seed": "5e9dda0985a96d74720f87f32a287fb4a6904a4bc9a7d9d49f6baff103d04149"
+  },
+  "physical_precheck": {
+    "n": 1968,
+    "rank_HX": 490,
+    "rank_HZ": 490,
+    "k": 988,
+    "CSS": true,
+    "A30_B_Psi3_C4": true,
+    "distance_not_verified": true
+  },
+  "checks": {
+    "A30": true,
+    "B_noncommutative": true,
+    "Psi3_nonzero": true,
+    "C4_free_XZ": true,
+    "not_a_distance_certificate": true
+  }
+}
