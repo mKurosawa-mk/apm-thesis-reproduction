@@ -8,11 +8,11 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-ENGINE = ROOT / 'programs/apm-20261211/even/run_general_seed.py'
+ENGINE = ROOT / 'programs/apm/even/run_general_seed.py'
 
 
 def read_json(path):
-    return json.loads(path.read_text(encoding='utf-8'))
+    return json.loads(path.read_text(encoding='utf-8-sig'))
 
 
 def main():
@@ -24,12 +24,13 @@ def main():
     parser.add_argument('--out', required=True, type=Path)
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--use-saved-obstruction', action='store_true',
-                        help='Independently check the saved obstruction for P176_D18 seed0020')
+                        help='Independently check a saved universal doubled obstruction')
     args = parser.parse_args()
     if args.workers < 1 or bool(args.trial) != bool(args.seed):
         parser.error('Use a positive worker count and supply --seed only with --trial.')
 
-    options = ['--root-batch', '16', '--node-limit', '2000000000', '--seconds-limit', '3600']
+    options = ['--root-batch', '24', '--node-limit', '0', '--seconds-limit', '240',
+               '--max-rounds', '6', '--max-composed-words', '100000000']
     if args.code is not None:
         path = ROOT / 'data/codes' / f'P{args.code}' / 'initial_seed.json'
         if not path.is_file():
@@ -40,20 +41,17 @@ def main():
         if args.trial not in trial_index:
             parser.error(f'Unknown trial {args.trial}.')
         config = trial_index[args.trial]
-        path = ROOT / config['inputs']
-        with path.open(encoding='utf-8') as stream:
-            seeds = (json.loads(line) for line in stream)
-            record = next((item for item in seeds if item['input']['id'] == args.seed), None)
+        record = next((item for item in config['cases'] if item['id'] == args.seed), None)
         if record is None:
             parser.error(f'Unknown seed {args.seed} in {args.trial}.')
-        seed = record['input']
+        seed = read_json(ROOT / record['input'])
         options = config['rerun_options']
         print('Recorded verdict:', record['expected_status'], flush=True)
 
     if args.use_saved_obstruction:
-        if (args.trial, args.seed) != ('P176_D18', 'P176_SEED_0020'):
-            parser.error('A saved obstruction is provided only for P176_D18 seed0020.')
-        certificate = ROOT / 'data/trials/P176_D18_seed0020_obstruction.json'
+        if args.trial is None or not record['evidence'].endswith('partial_doubled_certificate.json'):
+            parser.error('No saved universal doubled obstruction for this seed.')
+        certificate = ROOT / record['evidence']
         options = [*options, '--partial-doubled-certificate', str(certificate)]
 
     if args.out.exists():

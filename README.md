@@ -1,53 +1,75 @@
 # APM量子LDPC符号の構成実験の再現資料
 
-## 表5.2の再実行用パッケージ（v1.0.4）
+修士論文の2026年12月20日版（原稿コミット `2eebc8d`、表5.2）に対応する資料です。
 
-表5.2の19符号の係数と、構成・指定変更族内のNO_GO判定を再実行するための入力と設定を収録した。[実行手順](README_REPRODUCTION.md) は配布用ZIP `apm-reproduction-v1.0.4.zip` にも含まれる。保存結果・報告書の照合には引き続き `v1.0.3` を参照できる。
+**配布ファイルは [apm-reproduction-v1.0.5.zip](https://github.com/mKurosawa-mk/apm-thesis-reproduction/releases/download/v1.0.5/apm-reproduction-v1.0.5.zip) です。** 展開したフォルダを作業ディレクトリにしてください。Python 3.12と、PATH上のC11・C++17対応の `gcc`・`g++` を使用します。WindowsではMSYS2 UCRT64で確認しました。
 
-配布用ZIPのSHA-256は `61b7a2dee390a3e5525140232088506d611d136614ca1941edb5ff5ac7e42b26`。
+## 収録内容
 
-## 第5章・表5.2の照合資料（v1.0.3）
+- `data/code_index.csv` — 19符号の初期・完成係数、掲載パラメータ、採用方向、行列ハッシュ、距離上界の証人と個別判定報告。
+- `data/trial_index.csv` — 19条件各20件、計380件の独立監査済みNO_GOの集計。`data/trial_config.json` が各入力・証拠・監査報告への索引です。保存支持からの障害条件再計算334件、全方向共通の倍化障害の検証46件です。
+- `programs/apm/even/` — 偶数Pの構成実装。`programs/reproduction/` — 構成・距離・後段NO_GOの再実行用プログラム。ZIP内の `SHA256SUMS.txt` で収録物を照合できます。
 
-2026年12月11日の原稿 `0f603e5` に対応する。表5.2の19符号は、構成時に保証した下界と固定行列の独立監査で確定した厳密距離が一致した。P=192の掲載符号は `P192_SEED_0013`（厳密距離16）で、下記の旧版に収録した方向258の符号とは別の構成例である。
+## 実行方法
 
-- [construction_index.csv](construction_index.csv) に19符号の初期・完成係数、構成結果、段階C報告、固定行列、距離監査報告へのパスと、完成係数・検査行列のSHA-256を記載した。監査報告には両論理型の下界探索の根区間と、重みが厳密距離に等しい論理演算子の証人がある。
-- [trial_index.csv](trial_index.csv) に正式半周期バッチ11条件、追加試行4条件、先行試行8条件の集計とseed別記録へのパスを記載した。正式バッチは852件を生成し、703件を段階Dで除外、145件を後段でNO_GOと判定し、4件の構成に成功した。P=176・目標距離18には正式V4の確定記録を用いた。NO_GOは各seedの指定半周期変更族についての判定である。P=140・目標距離16の先行試行は、段階Dを通過した20件目までの範囲を集計した。
+### 完成符号の距離監査
 
-配布用ZIP `apm-results-v1.0.3.zip` を展開したルートを、索引CSV内のパスの起点とする。同じ索引はZIPにも同梱している。`thesis-20261211/SHA256SUMS.txt` は展開した資料の照合用である。
+~~~powershell
+python -B programs/reproduction/audit_code.py --P 170
+python -B programs/reproduction/audit_code.py --P 170 --out reruns/audit-P170 --workers 2
+~~~
 
-ZIPのSHA-256は `d4277b782a51cc173dc9b1c49eb45daa80bb74d861001631d6b9508a37517d73`。記録中の `<workspace>/` と `<user-profile>` は実行当時のパスを置き換えた表記で、同梱ファイルへの参照は索引を用いる。収録対象は保存済みの係数・報告・集計・判定記録である。段階Cの探索中間ファイルと、19符号の距離監査に使用した探索器・パターンカタログは別途必要となる。
+初めのコマンドは完成係数から検査行列を再構成し、行列ハッシュ、CSS直交性、4閉路の有無、階数、距離上界の証人を照合します。 `--out` を指定すると、C探索器で両論理型の全根を探索し、重み `d-2` 以下の非自明論理演算子を排除できた場合に `audit.json` の `d_exact` が確定します。未完了区間があれば厳密距離は空値です。
 
-## 旧版の実験記録（v1.0.1）
+C探索器 `distance_search.c` は既存の独立C実装です。表5.2の距離報告は笠井氏から受領したC++探索器による監査で、ソースのSHA-256は `c1c01dffa1ffd1ce486de3a04f7c8c72c6763d31874f4aae0d99b58093041790` です。
 
-旧版は以前の構成符号と目標距離を引き上げた試行、およびP=192の方向258に対する距離下界の記録を扱う。
+### 構成の再実行
 
-- [result_index.csv](result_index.csv) — P ごとの係数・独立監査・試行記録の索引。パスは Release 添付の `apm-results-v1.0.1.zip` の展開先を基準とする。
-- [programs/generate/](programs/generate/) — 生成プログラム。
-- [programs/audit/](programs/audit/) — 独立監査用の実行スクリプト。
-- `apm-results-v1.0.1.zip` — Release 添付。展開後の `results/README.md` に各フォルダの説明がある。
+~~~powershell
+python -B programs/reproduction/reproduce_seed.py --code 136 --out reruns/construct-P136 --workers 4
+python -B programs/reproduction/reproduce_seed.py --code 120 --out reruns/construct-P120 --workers 4
+~~~
 
-## 実行例
+`GENERAL_STATUS.json` の `CONSTRUCTED_AND_C_AUDITED` とC報告を参照します。選択した変更方向・完成係数・行列ハッシュが索引と一致した場合に掲載符号の再現と判断します。
 
-Windows PowerShell、Python 3.12、C++17 コンパイラ（実験では MSYS2 UCRT64 の g++）を用いる。
-以下はリポジトリ直下で `apm-results-v1.0.1.zip` を展開した場合の例。
+### 後段NO_GOの独立監査
 
-```powershell
-$env:PATH = "C:\msys64\ucrt64\bin;$env:PATH"
-$seed = (Resolve-Path '.\results\trials\P176_D16\TRIAL_004\input_seed.json').Path
-py -3.12 -u .\programs\generate\run_general_seed.py --input $seed --P 176 --d 16 --family full_half --out .\reruns\P176_D16 --workers 8 --a-engine okada --root-batch 0 --max-rounds 0 --node-limit 2000000000 --seconds-limit 7200 --max-composed-words 20000000 --max-r-combinations 100000000
+~~~powershell
+python -B programs/reproduction/audit_negative.py --trial P136_D16 --out reruns/no-go-P136-D16 --workers 4
+python -B programs/reproduction/audit_negative.py --out reruns/no-go-all --workers 4
+~~~
 
-$code = (Resolve-Path '.\results\codes\P176_D16\coefficients.json').Path
-& '.\programs\audit\run.ps1' -Seed $code -D 16 -Workers 8 -Exact -Budget 1800
-```
+`--trial` と `--seed` で対象を絞れます。保存した支持または倍化障害の証明書を入力に、物理検査行列を再構成し、全許容方向の排除を検証します。個別報告と `summary.json` に判定を記録します。範囲は固定seed・指定半周期変更族・A30とCSS直交性を満たす方向・目標距離です。
 
-前者は保存済み初期係数からの構成、後者は保存済み完成符号からの独立監査を行う。
-距離監査の結果は `PASS_EXACT_DISTANCE` と `d_exact=16` を確認する。
-試行の不存在判定は各初期係数から定まる指定半周期変更族の範囲に限る。
+保存支持のない新規計算を行う場合は、初期係数から構成工程を実行します。
 
-## 独立監査の依存ファイル
+~~~powershell
+python -B programs/reproduction/reproduce_seed.py --trial P132_D16 --seed P132_SEED_0002 --out reruns/P132-D16-0002
+~~~
 
-固定行列向け探索器とパターンカタログの公開元・使用版を、公開前にここへ記載する。
-監査スクリプトは、受領した一式を
-`programs/audit/vendor/kurosawa_p192_distance_20260918/` に配置する構成である。
-論文の距離16の監査には `programs/audit/patterns_extended/patterns_girth6_w16.txt` も用いる。
-使用版の照合値は各 `audit/report.json` 等を参照。
+実行上限で未判定となる場合は証明が確定するまで再開または予算の追加が必要です。探索上限は `data/trial_config.json` に記載しています。
+
+## 実行版と試験条件
+
+表5.2の17行は12月11日凍結版の固定入力再現、P136・P140の2行は12月18日の共通balanced生成規則による新規試行です。同梱した偶数P構成コード46ファイルは12月18日の実行版と同一です。12月11日版との差分は初期係数生成・バッチ処理入口 `run_apm_seed_to_dabc.py` の1ファイルであり、固定入力を用いる構成・検証の実装は共通です。
+
+- 12月11日版ZIPのSHA-256 `50c7e069651c1de8e5927aac73aba297c6e88f58021c2b5c1825f251e7946b4a`。
+- 12月18日実行版のマニフェストのSHA-256 `2a5bf60cc9c48547b92f287c71f3a7f9ace96ea5aeb05f727203ac953f46414a`。
+- 変更族はP126・150・170で `translation_half`、他の16設定で `full_half` です。
+- P136・P140の生成規則は `balanced` で、乱数初期値は順にD14が20261201、202752054、D16が202748046、20261342です。
+
+## 補助検証
+
+### P176の計算記録（補助資料）
+
+目標距離16、seed 0116では許容方向のアフィン空間の次元は14、各論理型の基底1056根を被覆し、回路と非零核語を各33,308個列挙しました。射影条件1,472件、非スタビライザの障害条件1,460件。外側支持4列の組合せ数の最大値は binom(1056,4) ≈ 5.15×10^10 です。
+
+### 既報符号の比較対象
+
+2026年12月14日に保存したカタログと既報値19件を照合しました。P=140は同じ (n,k) のS1（距離14）とS2（距離12）のうちS1を採用しました。P=192のS1〜S4はいずれも同じ (n,k) で距離16です。
+
+### 小規模モデルの全列挙照合（補助検証）
+
+- CSS二重被覆モデル30個（基底5列2行、変更ビット2個の全4方向、重み上限W=1,...,10）について、物理行列の非零ベクトルを全列挙しました。1,200件中68件が d>W、1,132件が d≤W であり、全件で障害判定と一致しました。
+- P=8のAPM 8族では乗数を1に固定し、b₀,d₀の半周期変更で得る全4方向の厳密距離2または4を、重み2・4の核語の列挙によって決定しました。重み上限2・4で64件の判定と一致しました。
+- 両試験の基底核語は全列挙で供給しました。APM試験で課した構成条件はA′です。

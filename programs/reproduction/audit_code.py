@@ -5,14 +5,12 @@ import csv
 import json
 import re
 import subprocess
-import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(HERE.parent / 'audit/scripts'))
 from audit_lib import build_apm, gf2_bits, parse_seed, sha256, validate_matrices
 
 
